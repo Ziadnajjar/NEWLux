@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "title": "Rick Owens Geobasket High",
+    "brand": "Rick Owens",
+    "category": "Footwear",
+    "size": "43 EU",
+    "condition": "Like New",
+    "price": 1850,
+    "originalPrice": 2300,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop"
+    ],
+    "likes": 112,
+    "seller": {
+      "id": "u1",
+      "name": "monoarchive",
+      "rating": 4.9,
+      "sales": 128
+    },
+    "description": "Iconic Geobasket in black/white. Kept in smoke-free studio. Includes dust bag."
+  }
+]
